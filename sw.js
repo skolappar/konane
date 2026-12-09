@@ -1,5 +1,5 @@
 /* Kōnane – offline efter första besöket. */
-const CACHE = 'varlden-konane-v2';
+const CACHE = 'varlden-konane-v3';
 const ASSETS = [
   './', 'index.html', 'ram.css', 'ram.js', 'spel.js', 'kotten.js', 'kotten/hej-utan.svg',
   'sma-ljud.js', 'larare.html', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'
